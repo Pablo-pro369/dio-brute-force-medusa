@@ -1,0 +1,10 @@
+msfadmin
+user
+service
+postgres
+admin
+root
+vagrant
+guest
+ftpuser
+sysadmin
